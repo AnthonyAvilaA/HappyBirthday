@@ -1,7 +1,5 @@
 # HappyBirthday / Presentation Card – Jetpack Compose
 
-## Estructura Fundamental de la Aplicación
-
 ## Componentes principales
 
 ### `PresentationCard`
